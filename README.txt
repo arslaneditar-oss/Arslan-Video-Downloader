@@ -3,7 +3,7 @@ ARSLAN VIDEO DOWNLOADER 2.0
 Features:
 - Blue and white mobile-friendly interface.
 - Direct video-file link checking and preview.
-- Save button for direct MP4, WEBM, MOV and M4V links.
+- Save button for direct MP4, 720 hd 4k WEBM, MOV and M4V links.
 - Offline app shell after first visit where supported.
 
 Important: This app does not extract or bypass restrictions on Facebook,
